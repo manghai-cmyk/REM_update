@@ -140,4 +140,47 @@ def extract_full_status() -> dict:
             stations_data[station]["niveau"] = "alerte"
             stations_data[station]["statut"] = "Alerte réseau"
             stations_data[station]["alertes"].extend(
-                a for a in alertes_globales if a not in
+                  a for a in alertes_globales if a not in stations_data[station]["alertes"]
+            )
+
+    # Résumé optimisé pour KWGT (centré sur Canora + compteur réseau)
+    focus = stations_data[STATION_FOCUS]
+    autres_stations_alerte = [
+        s for s, info in stations_data.items() if s != STATION_FOCUS and info["niveau"] != "normal"
+    ]
+    nb_autres = len(autres_stations_alerte)
+
+    if focus["niveau"] == "alerte":
+        kwgt_titre = f"{STATION_FOCUS} : Alerte"
+        kwgt_detail = focus["alertes"][0][:140] if focus["alertes"] else "Alerte en cours à Canora"
+    elif focus["niveau"] == "avertissement":
+        kwgt_titre = f"{STATION_FOCUS} : Ascenseur HS"
+        kwgt_detail = focus["alertes"][0][:140] if focus["alertes"] else "Ascenseur hors service à Canora"
+    else:
+        kwgt_titre = f"{STATION_FOCUS} : Service normal"
+        kwgt_detail = (
+            "RAS à Canora (service normal)"
+            if nb_autres == 0
+            else f"RAS à Canora ({nb_autres} alerte(s) ailleurs)"
+        )
+
+    payload = {
+        "kwgt": {
+            "station": STATION_FOCUS,
+            "titre": kwgt_titre,
+            "detail": kwgt_detail,
+            "niveau": focus["niveau"],
+            "nb_stations_touchees": nb_autres + (1 if focus["niveau"] != "normal" else 0),
+            "mis_a_jour": datetime.now(ZoneInfo("America/Toronto")).strftime("%Y-%m-%d %H:%M"),
+        },
+        "alertes_globales": alertes_globales,
+        "stations": stations_data,
+    }
+
+    OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"JSON mis à jour ({payload['kwgt']['mis_a_jour']}) : {kwgt_titre} | {kwgt_detail}")
+    return payload
+
+
+if __name__ == "__main__":
+    extract_full_status()
