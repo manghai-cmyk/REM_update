@@ -1,10 +1,11 @@
 import json
 import re
+import time
 import unicodedata
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 URL = "https://rem.info/fr/se-deplacer/etat-du-service"
 OUTPUT_PATH = Path("rem_statut.json")
@@ -46,19 +47,40 @@ def normalize_str(text: str) -> str:
     return "".join(ch for ch in nfkd if not unicodedata.combining(ch)).lower()
 
 
-def extract_full_status() -> dict:
+def fetch_page_lines(max_attempts: int = 3) -> list[str]:
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page(locale="fr-CA")
-        page.goto(URL, wait_until="networkidle", timeout=30000)
-        page.wait_for_timeout(2000)
+        try:
+            page = browser.new_page(locale="fr-CA")
+            page.set_default_timeout(30000)
 
-        lines = [
-            re.sub(r"\s+", " ", line).strip()
-            for line in page.inner_text("body").splitlines()
-            if re.sub(r"\s+", " ", line).strip()
-        ]
-        browser.close()
+            for attempt in range(1, max_attempts + 1):
+                try:
+                    print(f"Chargement de {URL} (essai {attempt}/{max_attempts})...")
+                    page.goto(URL, wait_until="domcontentloaded", timeout=45000)
+                    page.wait_for_function(
+                        "() => (document.body.innerText || '').length > 300",
+                        timeout=20000,
+                    )
+                    page.wait_for_timeout(2500)
+                    lines = [
+                        re.sub(r"\s+", " ", line).strip()
+                        for line in page.inner_text("body").splitlines()
+                        if re.sub(r"\s+", " ", line).strip()
+                    ]
+                    return lines
+                except (PlaywrightTimeoutError, Exception) as exc:
+                    print(f"Échec tentative {attempt}: {exc}")
+                    if attempt < max_attempts:
+                        time.sleep(3 * attempt)
+
+            raise RuntimeError("Impossible de charger la page d'état du service du REM.")
+        finally:
+            browser.close()
+
+
+def extract_full_status() -> dict:
+    lines = fetch_page_lines()
 
     stations_data = {
         s: {"niveau": "normal", "statut": "Service normal", "alertes": []}
@@ -118,45 +140,4 @@ def extract_full_status() -> dict:
             stations_data[station]["niveau"] = "alerte"
             stations_data[station]["statut"] = "Alerte réseau"
             stations_data[station]["alertes"].extend(
-                a for a in alertes_globales if a not in stations_data[station]["alertes"]
-            )
-
-    # Résumé optimisé pour KWGT (centré sur Canora + compteur réseau)
-    focus = stations_data[STATION_FOCUS]
-    autres_stations_alerte = [
-        s for s, info in stations_data.items() if s != STATION_FOCUS and info["niveau"] != "normal"
-    ]
-    if focus["niveau"] == "alerte":
-        kwgt_titre = f"{STATION_FOCUS} : Alerte"
-        kwgt_detail = focus["alertes"][0][:140]
-    elif focus["niveau"] == "avertissement":
-        kwgt_titre = f"{STATION_FOCUS} : Ascenseur HS"
-        kwgt_detail = focus["alertes"][0][:140]
-    else:
-        kwgt_titre = f"{STATION_FOCUS} : Service normal"
-
-    nb_autres = len(autres_stations_alerte)
-    if focus["niveau"] == "normal":
-        kwgt_detail = (
-            "RAS à Canora (service normal)"
-            if nb_autres == 0
-            else f"RAS à Canora ({nb_autres} alerte(s) ailleurs)"
-        )
-    elif not kwgt_detail:
-        kwgt_detail = "Alerte en cours à Canora"
-
-    payload = {
-        "kwgt": {
-            "station": STATION_FOCUS,
-            "titre": kwgt_titre,
-            "detail": kwgt_detail,
-            "niveau": focus["niveau"],
-            "nb_stations_touchees": nb_autres + (1 if focus["niveau"] != "normal" else 0),
-            "mis_a_jour": datetime.now(ZoneInfo("America/Toronto")).strftime("%Y-%m-%d %H:%M"),
-        },
-        "alertes_globales": alertes_globales,
-        "stations": stations_data,
-    }
-
-    OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    return payload
+                a for a in alertes_globales if a not in
