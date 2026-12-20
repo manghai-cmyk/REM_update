@@ -2,10 +2,10 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (1 alerte(s) ailleurs)",
+    "detail": "RAS à Canora (service normal)",
     "niveau": "normal",
-    "nb_stations_touchees": 1,
-    "mis_a_jour": "2026-11-24 14:38"
+    "nb_stations_touchees": 0,
+    "mis_a_jour": "2026-12-19 19:27"
   },
   "alertes_globales": [],
   "stations": {
@@ -14,14 +14,122 @@
       "statut": "Service normal",
       "alertes": []
     },
+    "Du Quartier": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Panama": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Île-des-Sœurs": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Gare Centrale": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
     "McGill": {
-      "niveau": "avertissement",
-      "statut": "Ascenseur HS",
-      "alertes": [
-        "Ascenseur 01 hors service — Station McGill"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Édouard-Montpetit": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Canora": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Ville-de-Mont-Royal": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Côte-de-Liesse": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Montpellier": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Du Ruisseau": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Bois-Franc": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Sunnybrooke": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Pierrefonds-Roxboro": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Île-Bigras": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Sainte-Dorothée": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Grand-Moulin": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Deux-Montagnes": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Marie-Curie": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "YUL-Aéroport-Montréal-Trudeau": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Anse-à-l'Orme": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Kirkland": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Fairview-Pointe-Claire": {
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
+    },
+    "Des Sources": {
       "niveau": "normal",
       "statut": "Service normal",
       "alertes": []
