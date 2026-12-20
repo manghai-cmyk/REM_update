@@ -1,138 +1,216 @@
 {
   "kwgt": {
     "station": "Canora",
-    "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (service normal)",
-    "niveau": "normal",
-    "nb_stations_touchees": 0,
-    "mis_a_jour": "2026-12-20 05:25"
+    "titre": "Canora : Alerte",
+    "detail": "Interruption de service — STATIONS — Ensemble du réseau",
+    "niveau": "alerte",
+    "nb_stations_touchees": 25,
+    "mis_a_jour": "2026-12-20 05:30"
   },
-  "alertes_globales": [],
+  "alertes_globales": [
+    "Interruption de service — STATIONS — Ensemble du réseau",
+    "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+  ],
   "stations": {
     "Brossard": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Du Quartier": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Panama": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Île-des-Sœurs": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Gare Centrale": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "McGill": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Édouard-Montpetit": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Canora": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Ville-de-Mont-Royal": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Côte-de-Liesse": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Montpellier": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Du Ruisseau": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Bois-Franc": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Sunnybrooke": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Pierrefonds-Roxboro": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Île-Bigras": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Sainte-Dorothée": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Grand-Moulin": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Deux-Montagnes": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Marie-Curie": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "YUL-Aéroport-Montréal-Trudeau": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Anse-à-l'Orme": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Kirkland": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Fairview-Pointe-Claire": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     },
     "Des Sources": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service — STATIONS — Ensemble du réseau",
+        "Interruption de service sur l'ensemble du reseau. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
+      ]
     }
   }
 }
