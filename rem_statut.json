@@ -2,10 +2,10 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (2 alerte(s) ailleurs)",
+    "detail": "RAS à Canora (service normal)",
     "niveau": "normal",
-    "nb_stations_touchees": 2,
-    "mis_a_jour": "2026-12-27 18:40"
+    "nb_stations_touchees": 0,
+    "mis_a_jour": "2026-12-27 18:45"
   },
   "alertes_globales": [],
   "stations": {
@@ -105,12 +105,9 @@
       "alertes": []
     },
     "Marie-Curie": {
-      "niveau": "avertissement",
-      "statut": "Ascenseur HS",
-      "alertes": [
-        "YUL-Aéroport Montréal-Trudeau — Marie-Curie — Ascenseur hors service",
-        "Marie-Curie — Ascenseur hors service — Ascenseur hors service"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "YUL-Aéroport-Montréal-Trudeau": {
       "niveau": "normal",
@@ -133,14 +130,9 @@
       "alertes": []
     },
     "Des Sources": {
-      "niveau": "avertissement",
-      "statut": "Ascenseur HS",
-      "alertes": [
-        "Ascenseur hors service — ASCENSEUR — Des Sources",
-        "18 h 37 — Ascenseur 01 (Accès station via Boul. Des Sources et quai 1). — Ascenseur 01 (Accès station via Boul. Des Sources et quai 1) hors service à la station Des Sources.",
-        "Ascenseur 01 (Accès station via Boul. Des Sources et quai 1). — Ascenseur 01 (Accès station via Boul. Des Sources et quai 1) hors service à la station Des Sources. — Interruptions de service planifiées",
-        "Ascenseur 01 (Accès station via Boul. Des Sources et quai 1) hors service à la station Des Sources. — Interruptions de service planifiées — STATIONS"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     }
   }
 }
