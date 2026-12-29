@@ -1,216 +1,148 @@
 {
   "kwgt": {
     "station": "Canora",
-    "titre": "Canora : Alerte",
-    "detail": "Interruption de service — STATIONS — Ensemble du réseau",
-    "niveau": "alerte",
-    "nb_stations_touchees": 25,
-    "mis_a_jour": "2026-12-29 06:15"
+    "titre": "Canora : Service normal",
+    "detail": "RAS à Canora (4 alerte(s) ailleurs)",
+    "niveau": "normal",
+    "nb_stations_touchees": 4,
+    "mis_a_jour": "2026-12-29 06:20"
   },
-  "alertes_globales": [
-    "Interruption de service — STATIONS — Ensemble du réseau",
-    "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-  ],
+  "alertes_globales": [],
   "stations": {
     "Brossard": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Du Quartier": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Panama": {
       "niveau": "alerte",
-      "statut": "Alerte réseau",
+      "statut": "Alerte service",
       "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
+        "Interruption de service entre Deux-Montagnes et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
       ]
     },
     "Île-des-Sœurs": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Gare Centrale": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "McGill": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Édouard-Montpetit": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Canora": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Ville-de-Mont-Royal": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Côte-de-Liesse": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Montpellier": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Du Ruisseau": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Bois-Franc": {
       "niveau": "alerte",
-      "statut": "Alerte réseau",
+      "statut": "Alerte service",
       "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
+        "Interruption de service entre Anse-à-l'Orme et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
       ]
     },
     "Sunnybrooke": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Pierrefonds-Roxboro": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Île-Bigras": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Sainte-Dorothée": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Grand-Moulin": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Deux-Montagnes": {
       "niveau": "alerte",
-      "statut": "Alerte réseau",
+      "statut": "Alerte service",
       "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
+        "Interruption de service — STATIONS — Deux-Montagnes",
+        "Interruption de service entre Deux-Montagnes et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
       ]
     },
     "Marie-Curie": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "YUL-Aéroport-Montréal-Trudeau": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Anse-à-l'Orme": {
       "niveau": "alerte",
-      "statut": "Alerte réseau",
+      "statut": "Alerte service",
       "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — STATIONS — Anse-à-l'Orme",
+        "Interruption de service entre Anse-à-l'Orme et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
       ]
     },
     "Kirkland": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Fairview-Pointe-Claire": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Des Sources": {
-      "niveau": "alerte",
-      "statut": "Alerte réseau",
-      "alertes": [
-        "Interruption de service — STATIONS — Ensemble du réseau",
-        "Interruption de service sur l'ensemble du reseau. — PROCHAINE MISE À JOUR : — 6 h 20"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     }
   }
 }
