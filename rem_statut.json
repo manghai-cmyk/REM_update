@@ -5,7 +5,7 @@
     "detail": "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruptio",
     "niveau": "alerte",
     "nb_stations_touchees": 25,
-    "mis_a_jour": "2026-12-29 07:00"
+    "mis_a_jour": "2026-12-29 07:05"
   },
   "alertes_globales": [
     "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
@@ -29,7 +29,7 @@
       "niveau": "alerte",
       "statut": "Alerte réseau",
       "alertes": [
-        "Interruption de service entre Bois-Franc et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h",
+        "Interruption de service entre Bois-Franc et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h 45",
         "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
       ]
     },
@@ -101,7 +101,7 @@
       "statut": "Alerte réseau",
       "alertes": [
         "Interruption de service — STATIONS — Bois-Franc",
-        "Interruption de service entre Bois-Franc et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h",
+        "Interruption de service entre Bois-Franc et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h 45",
         "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
       ]
     },
