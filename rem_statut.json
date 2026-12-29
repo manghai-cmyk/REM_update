@@ -1,148 +1,193 @@
 {
   "kwgt": {
     "station": "Canora",
-    "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (4 alerte(s) ailleurs)",
-    "niveau": "normal",
-    "nb_stations_touchees": 4,
-    "mis_a_jour": "2026-12-29 06:45"
+    "titre": "Canora : Alerte",
+    "detail": "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruptio",
+    "niveau": "alerte",
+    "nb_stations_touchees": 25,
+    "mis_a_jour": "2026-12-29 06:50"
   },
-  "alertes_globales": [],
+  "alertes_globales": [
+    "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+  ],
   "stations": {
     "Brossard": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Du Quartier": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Panama": {
       "niveau": "alerte",
-      "statut": "Alerte service",
+      "statut": "Alerte réseau",
       "alertes": [
-        "Interruption de service entre Deux-Montagnes et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
+        "Interruption de service entre Bois-Franc et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h",
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
       ]
     },
     "Île-des-Sœurs": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Gare Centrale": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "McGill": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Édouard-Montpetit": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Canora": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Ville-de-Mont-Royal": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Côte-de-Liesse": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Montpellier": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Du Ruisseau": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Bois-Franc": {
       "niveau": "alerte",
-      "statut": "Alerte service",
+      "statut": "Alerte réseau",
       "alertes": [
-        "Interruption de service entre Anse-à-l'Orme et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
+        "Interruption de service — STATIONS — Bois-Franc",
+        "Interruption de service entre Bois-Franc et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h",
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
       ]
     },
     "Sunnybrooke": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Pierrefonds-Roxboro": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Île-Bigras": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Sainte-Dorothée": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Grand-Moulin": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Deux-Montagnes": {
       "niveau": "alerte",
-      "statut": "Alerte service",
+      "statut": "Alerte réseau",
       "alertes": [
-        "Interruption de service — STATIONS — Deux-Montagnes",
-        "Interruption de service entre Deux-Montagnes et Panama dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
       ]
     },
     "Marie-Curie": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "YUL-Aéroport-Montréal-Trudeau": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Anse-à-l'Orme": {
       "niveau": "alerte",
-      "statut": "Alerte service",
+      "statut": "Alerte réseau",
       "alertes": [
-        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — STATIONS — Anse-à-l'Orme",
-        "Interruption de service entre Anse-à-l'Orme et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h"
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
       ]
     },
     "Kirkland": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Fairview-Pointe-Claire": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Des Sources": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte réseau",
+      "alertes": [
+        "Interruption de service sur l'ensemble du réseau. Cause: Conditions météo. Une mise à jour suivra vers 06h20. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     }
   }
 }
