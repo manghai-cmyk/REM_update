@@ -5,7 +5,7 @@
     "detail": "RAS à Canora (2 alerte(s) ailleurs)",
     "niveau": "normal",
     "nb_stations_touchees": 2,
-    "mis_a_jour": "2026-12-30 06:40"
+    "mis_a_jour": "2026-12-30 06:45"
   },
   "alertes_globales": [],
   "stations": {
@@ -73,7 +73,7 @@
       "niveau": "alerte",
       "statut": "Alerte service",
       "alertes": [
-        "Interruption de service entre Deux-Montagnes et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 6 h 40"
+        "Interruption de service entre Deux-Montagnes et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h 20"
       ]
     },
     "Sunnybrooke": {
@@ -106,7 +106,7 @@
       "statut": "Alerte service",
       "alertes": [
         "Interruption de service — STATIONS — Deux-Montagnes",
-        "Interruption de service entre Deux-Montagnes et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 6 h 40"
+        "Interruption de service entre Deux-Montagnes et Bois-Franc dans toutes les directions. — PROCHAINE MISE À JOUR : — 7 h 20"
       ]
     },
     "Marie-Curie": {
