@@ -2,10 +2,10 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (2 alerte(s) ailleurs)",
+    "detail": "RAS à Canora (service normal)",
     "niveau": "normal",
-    "nb_stations_touchees": 2,
-    "mis_a_jour": "2026-12-30 07:25"
+    "nb_stations_touchees": 0,
+    "mis_a_jour": "2026-12-30 07:31"
   },
   "alertes_globales": [],
   "stations": {
@@ -70,11 +70,9 @@
       "alertes": []
     },
     "Bois-Franc": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Interruption de service entre Deux-Montagnes et Bois-Franc dans toutes les directions. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Sunnybrooke": {
       "niveau": "normal",
@@ -102,12 +100,9 @@
       "alertes": []
     },
     "Deux-Montagnes": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Interruption de service — STATIONS — Deux-Montagnes",
-        "Interruption de service entre Deux-Montagnes et Bois-Franc dans toutes les directions. — RÉTABLISSEMENT PRÉVU : — 7 h 30"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Marie-Curie": {
       "niveau": "normal",
