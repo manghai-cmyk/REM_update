@@ -2,17 +2,20 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (service normal)",
+    "detail": "RAS à Canora (2 alerte(s) ailleurs)",
     "niveau": "normal",
-    "nb_stations_touchees": 0,
-    "mis_a_jour": "2026-12-31 23:45"
+    "nb_stations_touchees": 2,
+    "mis_a_jour": "2026-12-31 23:50"
   },
   "alertes_globales": [],
   "stations": {
     "Brossard": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte service",
+      "alertes": [
+        "Interruption de service — STATIONS — Brossard",
+        "Interruption de service entre Brossard et Édouard-Montpetit dans toutes les directions. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Du Quartier": {
       "niveau": "normal",
@@ -40,9 +43,11 @@
       "alertes": []
     },
     "Édouard-Montpetit": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte service",
+      "alertes": [
+        "Interruption de service entre Brossard et Édouard-Montpetit dans toutes les directions. — Service en cas d'interruption — En cas d'une fermeture planifiée, d'une interruption du REM d'une durée de plus de 45 minutes ou lorsque la panne est d'une durée indéterminée, des options de déplacement sont disponibles afin d'assurer vos trajets."
+      ]
     },
     "Canora": {
       "niveau": "normal",
