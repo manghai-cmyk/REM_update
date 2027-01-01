@@ -2,17 +2,19 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (service normal)",
+    "detail": "RAS à Canora (3 alerte(s) ailleurs)",
     "niveau": "normal",
-    "nb_stations_touchees": 0,
-    "mis_a_jour": "2026-12-31 19:40"
+    "nb_stations_touchees": 3,
+    "mis_a_jour": "2026-12-31 19:45"
   },
   "alertes_globales": [],
   "stations": {
     "Brossard": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte service",
+      "alertes": [
+        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 19 h 44 — Les équipes analysent la situation sur le REM 101 et 103 à l'arrêt."
+      ]
     },
     "Du Quartier": {
       "niveau": "normal",
@@ -70,9 +72,11 @@
       "alertes": []
     },
     "Bois-Franc": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte service",
+      "alertes": [
+        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 19 h 44 — Les équipes analysent la situation sur le REM 101 et 103 à l'arrêt."
+      ]
     },
     "Sunnybrooke": {
       "niveau": "normal",
@@ -100,9 +104,12 @@
       "alertes": []
     },
     "Deux-Montagnes": {
-      "niveau": "normal",
-      "statut": "Service normal",
-      "alertes": []
+      "niveau": "alerte",
+      "statut": "Alerte service",
+      "alertes": [
+        "Ralentissement de service — STATIONS — Deux-Montagnes",
+        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 19 h 44 — Les équipes analysent la situation sur le REM 101 et 103 à l'arrêt."
+      ]
     },
     "Marie-Curie": {
       "niveau": "normal",
