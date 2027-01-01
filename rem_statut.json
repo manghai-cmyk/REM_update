@@ -5,7 +5,7 @@
     "detail": "RAS à Canora (3 alerte(s) ailleurs)",
     "niveau": "normal",
     "nb_stations_touchees": 3,
-    "mis_a_jour": "2026-12-31 20:05"
+    "mis_a_jour": "2026-12-31 20:10"
   },
   "alertes_globales": [],
   "stations": {
@@ -13,7 +13,7 @@
       "niveau": "alerte",
       "statut": "Alerte service",
       "alertes": [
-        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 19 h 49 — Vérification en cours sur les voies."
+        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 20 h 05 — Intervention terminée. Le service reste ralenti de Deux-Montagnes à Bois-Franc direction A1-Brossard."
       ]
     },
     "Du Quartier": {
@@ -75,7 +75,7 @@
       "niveau": "alerte",
       "statut": "Alerte service",
       "alertes": [
-        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 19 h 49 — Vérification en cours sur les voies."
+        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 20 h 05 — Intervention terminée. Le service reste ralenti de Deux-Montagnes à Bois-Franc direction A1-Brossard."
       ]
     },
     "Sunnybrooke": {
@@ -108,7 +108,7 @@
       "statut": "Alerte service",
       "alertes": [
         "Ralentissement de service — STATIONS — Deux-Montagnes",
-        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 19 h 49 — Vérification en cours sur les voies."
+        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 20 h 05 — Intervention terminée. Le service reste ralenti de Deux-Montagnes à Bois-Franc direction A1-Brossard."
       ]
     },
     "Marie-Curie": {
