@@ -2,10 +2,10 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (2 alerte(s) ailleurs)",
+    "detail": "RAS à Canora (service normal)",
     "niveau": "normal",
-    "nb_stations_touchees": 2,
-    "mis_a_jour": "2027-01-01 00:05"
+    "nb_stations_touchees": 0,
+    "mis_a_jour": "2027-01-01 00:10"
   },
   "alertes_globales": [],
   "stations": {
@@ -25,19 +25,14 @@
       "alertes": []
     },
     "Île-des-Sœurs": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Interruption de service — STATIONS — Île-des-Sœurs",
-        "Interruption de service entre Île-des-Sœurs et Gare Centrale dans toutes les directions. — RÉTABLISSEMENT PRÉVU : — 0 h 15"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Gare Centrale": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Interruption de service entre Île-des-Sœurs et Gare Centrale dans toutes les directions. — RÉTABLISSEMENT PRÉVU : — 0 h 15"
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "McGill": {
       "niveau": "normal",
