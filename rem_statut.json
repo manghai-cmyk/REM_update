@@ -2,19 +2,17 @@
   "kwgt": {
     "station": "Canora",
     "titre": "Canora : Service normal",
-    "detail": "RAS à Canora (3 alerte(s) ailleurs)",
+    "detail": "RAS à Canora (service normal)",
     "niveau": "normal",
-    "nb_stations_touchees": 3,
-    "mis_a_jour": "2026-12-31 20:10"
+    "nb_stations_touchees": 0,
+    "mis_a_jour": "2026-12-31 20:15"
   },
   "alertes_globales": [],
   "stations": {
     "Brossard": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 20 h 05 — Intervention terminée. Le service reste ralenti de Deux-Montagnes à Bois-Franc direction A1-Brossard."
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Du Quartier": {
       "niveau": "normal",
@@ -72,11 +70,9 @@
       "alertes": []
     },
     "Bois-Franc": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 20 h 05 — Intervention terminée. Le service reste ralenti de Deux-Montagnes à Bois-Franc direction A1-Brossard."
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Sunnybrooke": {
       "niveau": "normal",
@@ -104,12 +100,9 @@
       "alertes": []
     },
     "Deux-Montagnes": {
-      "niveau": "alerte",
-      "statut": "Alerte service",
-      "alertes": [
-        "Ralentissement de service — STATIONS — Deux-Montagnes",
-        "Ralentissement de service entre Deux-Montagnes et Bois-Franc en direction de A1-Brossard. — 20 h 05 — Intervention terminée. Le service reste ralenti de Deux-Montagnes à Bois-Franc direction A1-Brossard."
-      ]
+      "niveau": "normal",
+      "statut": "Service normal",
+      "alertes": []
     },
     "Marie-Curie": {
       "niveau": "normal",
